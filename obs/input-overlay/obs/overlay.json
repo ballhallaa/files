@@ -3,11 +3,11 @@
     "default_width": 157,
     "elements": [
         {
-            "code": 18,
-            "id": "w",
+            "code": 107,
+            "id": "up",
             "mapping": [
-                161,
-                1,
+                1120,
+                787,
                 157,
                 128
             ],
@@ -19,11 +19,11 @@
             "z_level": 1
         },
         {
-            "code": 31,
-            "id": "a",
+            "code": 108,
+            "id": "left",
             "mapping": [
-                641,
-                1,
+                961,
+                787,
                 157,
                 128
             ],
@@ -35,11 +35,11 @@
             "z_level": 1
         },
         {
-            "code": 32,
-            "id": "s",
+            "code": 110,
+            "id": "down",
             "mapping": [
-                801,
-                1,
+                1281,
+                787,
                 157,
                 128
             ],
@@ -51,11 +51,11 @@
             "z_level": 1
         },
         {
-            "code": 33,
-            "id": "d",
+            "code": 109,
+            "id": "right",
             "mapping": [
-                961,
-                1,
+                1442,
+                787,
                 157,
                 128
             ],
@@ -67,7 +67,7 @@
             "z_level": 1
         },
         {
-            "code": 57,
+            "code": 83,
             "id": "space",
             "mapping": [
                 1301,
@@ -102,5 +102,6 @@
     "overlay_height": 394,
     "overlay_width": 431,
     "space_h": -20,
-    "space_v": 5
+    "space_v": 5,
+    "version": 508
 }
