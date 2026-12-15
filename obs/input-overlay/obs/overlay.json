@@ -3,7 +3,7 @@
     "default_width": 157,
     "elements": [
         {
-            "code": 107,
+            "code": 52,
             "id": "up",
             "mapping": [
                 1120,
@@ -19,7 +19,7 @@
             "z_level": 1
         },
         {
-            "code": 108,
+            "code": 66,
             "id": "left",
             "mapping": [
                 961,
@@ -35,7 +35,7 @@
             "z_level": 1
         },
         {
-            "code": 110,
+            "code": 51,
             "id": "down",
             "mapping": [
                 1281,
@@ -51,7 +51,7 @@
             "z_level": 1
         },
         {
-            "code": 109,
+            "code": 53,
             "id": "right",
             "mapping": [
                 1442,
